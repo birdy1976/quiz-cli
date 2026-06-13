@@ -1,0 +1,55 @@
+Ist das eine Frage?
+A) Ja
+B) Nein
+C) Vielleicht
+D) Wer weiss?
+E) Hm?
+ANSWER: A
+
+Ist das ein Rätsel?
+A) Rätsel
+B) Frage
+C) Antwort
+D) Unklar
+E) Unbekannt
+ANSWER: B
+
+Wie alt ist die Erde?
+A) 4,5 Milliarden Jahre
+B) 4,6 Milliarden Jahre
+C) 4,7 Milliarden Jahre
+D) 4,8 Milliarden Jahre
+E) 4,9 Milliarden Jahre
+ANSWER: A
+
+Wer hat die Relativitätstheorie entwickelt?
+A) Einstein
+B) Newton
+C) Tesla
+D) Galileo
+E) Curie
+ANSWER: A
+
+Was ist die Hauptstadt von Frankreich?
+A) Berlin
+B) Madrid
+C) Paris
+D) Rom
+E) London
+ANSWER: C
+
+Wie viele Kontinente gibt es?
+A) 5
+B) 6
+C) 7
+D) 8
+E) 9
+ANSWER: C
+
+Welches Element hat das chemische Symbol Au?
+A) Gold
+B) Silber
+C) Kupfer
+D) Eisen
+E) Blei
+ANSWER: A
