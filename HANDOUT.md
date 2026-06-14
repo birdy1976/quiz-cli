@@ -11,11 +11,11 @@ Auf GitHub neues Repository anlegen mit:
 * Add license (MIT)
 
 ## Tunnel zu Ollama auf Mac
-Auf Notebook (Befehl erklären):
+Auf dem Notebook ausführen:
 
 `ssh -t me@mac.local -L 11434:localhost:11434 -- /opt/homebrew/bin/tmux`
 
-Ollama uf Mac starten:
+Ollama auf dem Mac starten:
 
 `OLLAMA_MAX_LOADED_MODELS="1"
   OLLAMA_KEEP_ALIVE="-1"
@@ -29,7 +29,7 @@ Repository klonen:
 
 `git clone https://github.com/birdy1976/quiz-cli.git`
 
-Zed öffnen …
+Mit Zed öffnen …
 
 `zed quiz-cli/`
 
@@ -47,9 +47,13 @@ Skills installieren:
 
 **Hinweis:** Der `python-cli-prompt-generator` ist selbst erstellt o_O
 
-Sicherstellen, dass Pytest installiert ist:
+Sicherstellen, dass Pytest (inklusive Coverage) und Pylint installiert sind:
 
 `pipx install pytest`
+
+`pipx install --include-deps pytest-cov`
+
+`pipx install pylint`
 
 ## Auftrag (Prompt) erstellen
 Dem Zed Agent (im Write-Profil) den Auftrag generieren lassen:
@@ -87,15 +91,26 @@ Du bist ein /python-expert führe @PROMPT.md aus! Bei Fragen melden. Danke!
 
 Ab und zu schauen, was läuft; evtl. helfen oder unterbrechen.
 
+## Testabdeckung überprüfen
+
+`coverage run learn.py learn.txt && coverage report -m && coverage html`
+
 ## Programm testen
-Programm testen und Probleme / Änderungen an Zed Agenten melden.
+Programm testen und Probleme / zusätzliche Tests an Zed Agenten melden.
+
+`pytest -v` (falls nicht schon vom Agenten gemacht)
+
+## Code prüfen und verbessern
+Fehler, Stilprobleme und unklare Stellen im Code erkennen:
+
+`pylint --score=yes learn.py test_learn.py`
 
 ## AGENT.md
-Die Datei `AGENT.md` erstellen in OpenCode (hat Skill dafür):
+Die Datei `AGENT.md` erstellen in OpenCode, bietet diesen Skill dafür:
 
 `/init`
 
-`AGENT.md` hilft Agenten bei der Einarbeit in das Projekt.
+**Hinweis:**`AGENT.md` hilft Agenten bei der Einarbeit in das Projekt.
 
 ## Erster Release
 Sobald das Programm sauber läuft, erstes Mal commiten:

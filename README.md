@@ -7,7 +7,7 @@ Nur Python‑Standardbibliothek nötig.
 
 ## Nutzung
 ```sh
-python learn.py learn.txt
+python3 learn.py learn.txt
 ```
 
 ## Test
