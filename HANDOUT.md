@@ -33,13 +33,11 @@ Mit Zed öffnen …
 
 `zed quiz-cli/`
 
-… und prüfen, ob Ollama als Provider erkannt wird und `qwen3.6:35b-a3b` laden.
+… und prüfen, ob Ollama als Provider erkannt wird und `gpt-oss:20b` laden.
 
 Skills installieren:
 
 `npx skills add https://github.com/birdy1976/skills --skill python-cli-prompt-generator`
-
-`npx skills add https://github.com/shubhamsaboo/awesome-llm-apps --skill python-expert`
 
 `npx skills add https://github.com/wshobson/agents --skill python-testing-patterns`
 
@@ -59,7 +57,7 @@ Sicherstellen, dass Pytest (inklusive Coverage) und Pylint installiert sind:
 Dem Zed Agent (im Write-Profil) den Auftrag generieren lassen:
 
 ```
-Erstelle die Datei @PROMPT.md mit /python-cli-prompt-generator pytest-mini:
+Erstelle die Datei PROMPT.md mit /python-cli-prompt-generator pytest-mini:
 
 A) learn.py mit Python 3:
 * Nimmt als Argument eine Textdatei mit Aiken-Fragen
@@ -86,7 +84,7 @@ ANSWER: A
 
 ## Zed Agent beauftragen
 ```
-Du bist ein /python-expert führe @PROMPT.md aus! Bei Fragen melden. Danke!
+Du bist ein Python-Experte, der sich auskennt mit /python-testing-patterns. Führe @PROMPT.md aus! PS: Pytest so aufrufen: `pytest -v test_learn.py`
 ```
 
 Ab und zu schauen, was läuft; evtl. helfen oder unterbrechen.
